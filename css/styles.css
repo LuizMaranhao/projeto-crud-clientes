@@ -1,0 +1,116 @@
+/* Importa uma fonte moderna e limpa do Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Segoe+UI:wght@400;600&display=swap');
+
+/* Reset básico para zerar margens e preenchimentos de todos os elementos */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /* Garante que bordas não aumentem o tamanho dos elementos */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* Define a fonte padrão */
+}
+
+/* Estilização do corpo (fundo da página) */
+body {
+    background-color: #f0f2f5; /* Cor de fundo cinza azulado bem clarinho */
+    display: flex;
+    justify-content: center; /* Centraliza o conteúdo horizontalmente */
+    padding: 50px 20px; /* Espaçamento superior para não colar no topo */
+}
+
+/* Container que segura todo o conteúdo (o "card" branco) */
+.container {
+    background-color: #ffffff; /* Fundo branco para o card */
+    width: 100%;
+    max-width: 700px; /* Limita a largura para ficar elegante no PC */
+    padding: 30px;
+    border-radius: 12px; /* Bordas arredondadas */
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1); /* Sombra suave para dar profundidade */
+}
+
+/* Título principal */
+h1 {
+    text-align: center;
+    color: #1a1a1a;
+    margin-bottom: 25px;
+}
+
+/* Estilização do formulário de cadastro */
+form {
+    display: flex;
+    gap: 10px; /* Espaço entre os inputs e o botão */
+    margin-bottom: 30px;
+}
+
+/* Campos de entrada (Nome e E-mail) */
+input {
+    flex: 1; /* Faz os inputs ocuparem o máximo de espaço possível */
+    padding: 12px 15px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    outline: none; /* Remove a borda padrão ao clicar */
+    transition: border-color 0.3s; /* Suaviza a troca de cor ao focar */
+}
+
+/* Efeito quando o usuário clica no input */
+input:focus {
+    border-color: #007bff; /* Borda fica azul ao selecionar */
+}
+
+/* Botão de cadastrar (Azul) */
+button[type="submit"] {
+    background-color: #28a745; /* Verde para indicar ação positiva */
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+/* Efeito de passar o mouse no botão verde */
+button[type="submit"]:hover {
+    background-color: #218838; /* Escurece o verde ao passar o mouse */
+}
+
+/* Estilização da tabela de clientes */
+table {
+    width: 100%;
+    border-collapse: collapse; /* Remove vãos entre as bordas das células */
+    margin-top: 20px;
+}
+
+/* Cabeçalho da tabela */
+th {
+    background-color: #f8f9fa;
+    color: #6c757d;
+    text-align: left;
+    padding: 12px;
+    border-bottom: 2px solid #dee2e6;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+}
+
+/* Células da tabela (onde ficam os nomes) */
+td {
+    padding: 15px 12px;
+    border-bottom: 1px solid #eee;
+    color: #444;
+}
+
+/* Botão de excluir (Vermelho) */
+.btn-excluir {
+    background-color: #dc3545;
+    color: white;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 0.85rem;
+    transition: opacity 0.2s;
+}
+
+/* Efeito de passar o mouse no botão de excluir */
+.btn-excluir:hover {
+    opacity: 0.8; /* Fica levemente transparente ao passar o mouse */
+}
